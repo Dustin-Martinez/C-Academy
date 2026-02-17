@@ -33,21 +33,20 @@ While the platform is **not yet fully functional** and some interactive elements
 
 ---
 
-## 📁 Project Structure  
+## 📂 File Architecture
 
-project(yana)/
-├── home.html # Landing page
-├── about.html # About us & team information
-├── tutorial.html # Tutorial content
-├── history.html # History of C Programming
-├── interface.html # Interface / settings UI
-├── settings.html # User settings page
-├── stylesheet1-6.css # Page-specific stylesheets
-├── images/ # Logos, team photos, media assets
-└── README.md # Project documentation
-
+- **home.html** – Landing page  
+- **about.html** – About us & team information  
+- **tutorial.html** – Tutorial content  
+- **history.html** – History of C Programming  
+- **interface.html** – Interface / settings UI  
+- **settings.html** – User settings page  
+- **stylesheet1-6.css** – Page-specific stylesheets  
+- **images/** – Logos, team photos, media assets  
+- **README.md** – Project documentation  
 
 ---
+
 
 ## 👥 Team Members  
 
