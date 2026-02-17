@@ -1,0 +1,228 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    font-family: "Merriweather", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.video-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+
+#background-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.video-background::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    position: relative;
+}
+
+.logo img {
+    height: 50px;
+}
+
+nav {
+    padding: 10px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+nav a {
+    color: white;   
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 1.1em;
+    transition: transform 0.3s ease, text-shadow 0.3s ease; 
+}
+
+nav a:hover {
+    transform: scale(1.1);
+    color: rgb(231, 247, 0);
+}
+
+.search input {
+    padding: 10px;
+    font-size: 1em;
+    border: none;
+    border-radius: 5px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(to right, rgb(7, 119, 223), rgba(0,0,0));
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.header .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #4a90e2;
+    display: flex;
+    align-items: center;  
+    
+}
+
+.header .search input {
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.container {
+    display: flex;
+}
+
+.sidebar {
+    width: 20%;
+    padding: 1rem;
+}
+
+.sidebar h3 {
+    color: white;
+    font-size: 2rem;
+    margin-top: 1rem;
+    text-shadow: 1px 0px 5px rgb(231, 247, 0);
+}
+
+.sidebar p {
+    color: white;
+    font-size: 0.7rem;
+    margin-right: 1rem;
+    margin-bottom: 1.7rem;
+    text-shadow: 1px 0px 5px rgb(231, 247, 0);
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin-bottom: 0.5rem;
+}
+
+.sidebar ul li a {
+    text-decoration: none;
+    color: white;
+    text-shadow: 1px 0px 5px aqua;
+    border-bottom: 4px solid #3509c8;
+    display: block;
+    width: 80%;
+    font-size: 1.1em;
+    padding-bottom: 5px;
+    transition: all 0.3s ease;
+}
+
+.sidebar ul li a:hover {
+    color: white; 
+    text-shadow: 1px 0px 5px rgb(208, 249, 25); 
+    border-bottom: 4px solid rgba(20, 221, 236, 0.8); 
+    padding-bottom: 8px; 
+    transform: scale(1.1); 
+}
+
+main {
+    width: 80%;
+    padding: 2rem;
+}
+
+main h1 {
+    font-size: 2.7rem;
+    color: white;
+    text-shadow: 1px 0px 5px rgb(231, 247, 0);
+    text-align: center;
+}
+
+.code-example {
+    color:white;
+    background: linear-gradient(to right, #3509c8, black);
+    padding: 1rem;
+    margin: 1rem;
+    border-radius: 10px;
+    width: 100vh;
+    margin: 20px auto; 
+}
+
+.code-example .code-block {
+    background: #282c34;
+    color: #61dafb;
+    padding: 1rem;
+    border-radius: 5px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.code-example button {
+    margin-top: 0.5rem;
+    padding: 0.5rem;
+    background: linear-gradient(to left, rgba(53, 9, 200, 0.7), rgba(0,0,0,0.3));
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.text-container {
+    width: 80%;   
+    margin: 20px auto;   
+    padding: 30px;                 
+    background: linear-gradient(to right, rgba(53, 9, 200, 0.7), rgba(0,0,0,0.3));
+    border-radius: 8px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    font-family: "Merriweather", serif;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 1.6;  
+    color: white;  
+    text-align: center;
+    margin-bottom: 8vh;
+    box-shadow: 0 0 5px 3px  #61dafb;
+}
+
+.text-container p {
+    margin-bottom: 15px;
+    font-size: 1.3em;
+}
+
+.text-container h3 {
+    font-size: 1.7em;
+    margin-bottom: 10px;
+    color:white;
+}
+
+.logo p {
+    color: white;
+    padding-left: 10px;
+}

@@ -1,0 +1,21 @@
+# Video files (use Git LFS if needed)
+*.mp4
+*.webm
+*.mov
+*.avi
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Node modules (if using build tools later)
+node_modules/

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coming Soon</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="stylesheet2.css">
+</head>
+<body>
+        <!-- Overlay with logo -->
+    <div class="overlay" id="overlay">
+        <div class="logo"></div>
+    </div>
+
+    <div class="video-background">
+        <video autoplay muted loop id="background-video">
+            <source src="images/bginterface.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+            <div class = "mainbox">
+            <div class="content">
+                <h1>Stay Tuned!</h1>
+                <p>Our site will be</p>
+                <h1>launching soon.</h1>
+                <a class="box1">
+                    <button class="button" id="get-started-btn">Get Started</button>
+                    <button class="button" id="show-signup-btn">Sign Up / Log In</button>
+                </a>
+        </div>
+
+        <div id="signup-form-container">
+            <button class="exit-btn" id="exit-btn">&times;</button>
+            <h3>Create an Account</h3>
+            <div id="feedback" class="feedback"></div>
+            <form id="signup-form">
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" name="username" required placeholder="Enter username">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="Enter your email">
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" required placeholder="Create a password">
+                </div>
+                <div class="form-group">
+                    <label for="confirm-password">Confirm Password</label>
+                    <input type="password" id="confirm-password" name="confirm-password" required placeholder="Confirm your password">
+                </div>
+                <button type="button" id="signup-btn" class="submit-button" href = "home.html">Sign Up</button>
+            </form>
+        </div>
+    
+
+        <div class="content2">
+            <ul class="social-links">
+                <li><a href="#" target="_blank" class="fab fa-instagram" title="Instagram"></a></li>
+                <li><a href="#" target="_blank" class="fab fa-facebook" title="Facebook"></a></li>
+                <li><a href="#" target="_blank" class="fab fa-linkedin" title="LinkedIn"></a></li>
+                <li><a href="mailto:example@example.com" target="_blank" class="fas fa-envelope" title="Email"></a></li>
+                <li><a href="#" target="_blank" class="fab fa-twitter" title="Twitter"></a></li>
+            </ul>
+            <div class="nav-links">
+                <a href="#">Collabs</a>
+                <a href="#">Browse</a>
+                <a href="#">Version's</a>
+                <a href="#">Reviews</a>
+                <a href="#">What's New?</a>
+            </div>
+            <div class="contacts">
+                <span>Contact us: 09*-***-****</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Add a click event listener to the overlay to show the content when clicked
+    document.getElementById("overlay").addEventListener("click", function() {
+            // Fade out the overlay
+            this.style.opacity = "0";  
+            
+            // After 1 second (time for opacity transition), hide overlay and show main content
+            setTimeout(function() {
+                document.getElementById("overlay").style.display = "none";  // Remove overlay completely
+                const mainBox = document.querySelector(".mainbox");
+                mainBox.style.opacity = "1";  // Fade in the content
+            }, 1000); // Wait for the fade-out to complete
+        });
+    // Show Sign Up Form when "Sign Up / Log In" button is clicked
+    document.getElementById("show-signup-btn").addEventListener("click", function() {
+        document.getElementById("signup-form-container").style.display = "block";  // Show the form
+        document.getElementById("show-signup-btn").style.display = "none"; // Hide the button
+    });
+
+    // Close the Sign Up Form when exit button is clicked
+    document.getElementById("exit-btn").addEventListener("click", function() {
+        document.getElementById("signup-form-container").style.display = "none";  // Hide the form
+        document.getElementById("show-signup-btn").style.display = "block"; // Show the sign-up button again
+    });
+
+    // Handle the sign-up form submission
+    document.getElementById("signup-btn").addEventListener("click", function() {
+        // Get form data
+        const username = document.getElementById("username").value;
+        const email = document.getElementById("email").value;
+        const password = document.getElementById("password").value;
+        const confirmPassword = document.getElementById("confirm-password").value;
+
+        // Get feedback element
+        const feedback = document.getElementById("feedback");
+
+        // Clear previous feedback
+        feedback.textContent = "";
+
+        // Validate that all fields are filled out
+        if (!username || !email || !password || !confirmPassword) {
+            feedback.textContent = "Please fill in all fields.";
+            feedback.style.color = "red";
+            return;
+        }
+
+        // Validate passwords match
+        if (password !== confirmPassword) {
+            feedback.textContent = "Passwords do not match!";
+            feedback.style.color = "red";
+            return;
+        }
+
+        // Simulate successful signup
+        feedback.textContent = `Account created for ${username} with email ${email}!`;
+        feedback.style.color = "green";
+
+        // Redirect to another page (e.g., home.html) after successful signup
+        setTimeout(function() {
+        window.location.href = "home.html";  // Redirect to home.html after 2 seconds
+    }, 2000); // 2000 milliseconds = 2 seconds delay
+    });
+
+        document.addEventListener("DOMContentLoaded", function() {
+        document.getElementById("get-started-btn").addEventListener("click", function() {
+        window.location.href = "home.html"; // Redirect to home.html when clicked
+        });
+    });
+</script>
+
+</body>
+</html>
